@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://go-anything.com/">
-    <img src="https://raw.githubusercontent.com/boracomet/go-anything/main/docs/assets/gondalf.png" width="140" height="140" alt="Gondalf, the Go Anything gopher wizard">
+    <img src="https://raw.githubusercontent.com/boracomet/go-anything/main/docs/assets/gondalf-square.png" width="160" height="160" alt="Gondalf, the Go Anything gopher wizard">
   </a>
 </p>
 
